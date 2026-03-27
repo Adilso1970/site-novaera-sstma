@@ -1,0 +1,5 @@
+RELATÓRIO DE VARREDURA DE CONTEÚDO INSEGURO
+Pasta: C:\Users\BARAO\Desktop\SITE BARÃO AUTOMAÇÃO
+Data: 27/03/2026 08:13:29
+
+Nenhuma referência insegura encontrada com os padrões pesquisados.
